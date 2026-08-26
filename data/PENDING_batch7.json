@@ -1,0 +1,10 @@
+{
+  "note": "Raw data as given by Zen. No calculations applied. No assumptions made.",
+  "products": [
+    {"num": 1, "title": "2 Printed Jars + 1 Printed Tray, Metal", "size": "2 jars 4\" each, tray 8\"", "price": 295, "box": null},
+    {"num": 2, "title": "Meena Jar Printed (Dry Fruit Jar, customizable print)", "size": "4-4.5\"", "price": 120, "box": null},
+    {"num": 3, "title": "2 Jar + 1 Basket, Metal Copper Colour", "size": "4\" jar, 8\" basket", "price": 305, "box": null},
+    {"num": 4, "title": "Set of 3 Urli", "size": "8\", 10\", 12\"", "price": 550, "box": null},
+    {"num": 5, "title": "3 Tea Light Stands, Metal", "size": "8\", 10\", 12\"", "price": 400, "box": null}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "note": "Raw data as given by Zen. No calculations applied. No assumptions made.",
+  "products": [
+    {"num": 1, "title": "Sunflower Brass Votive", "size": "3\"", "manufacturing_rate": 100, "box": "4\" box, \u20b930 extra"},
+    {"num": 2, "title": "Beautiful Brass Votive", "size": "3\"", "manufacturing_rate": 105, "box": "\u20b930 extra"},
+    {"num": 3, "title": "Brass Leaf Votive", "size": "3\" and 4\" available", "manufacturing_rate": {"3in": 105, "4in": 115}, "box": "\u20b930 extra"},
+    {"num": 4, "title": "Brass Plate (for lil murti or other stuff)", "size": "4\" (78g) and 5\" laser (120g)", "manufacturing_rate": {"4in": 200, "5in_laser": 300}, "box": null},
+    {"num": 5, "title": "Brass + Iron Votive", "size": "4\"", "manufacturing_rate": {"per_pc": 90, "set_of_6": 540}, "box": "\u20b940 extra"},
+    {"num": 6, "title": "Brass Unique Votive", "size": "3x5", "manufacturing_rate": 140, "box": "\u20b935 extra"}
+  ]
+}

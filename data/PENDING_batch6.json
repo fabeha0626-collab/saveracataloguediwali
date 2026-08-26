@@ -1,0 +1,16 @@
+{
+  "note": "Raw data as given by Zen. No calculations applied. No assumptions made.",
+  "products": [
+    {"num": 1, "title": "Brass & Glass Lantern/Candle Holder (multi-size set)", "size_weight_price_table": [
+      {"index": 0, "size": "6\"", "weight_kg": 0.080, "price": 285},
+      {"index": 1, "size": "7\"", "weight_kg": 0.110, "price": 335},
+      {"index": 2, "size": "8\"", "weight_kg": 0.160, "price": 440},
+      {"index": 3, "size": "9\"", "weight_kg": 0.210, "price": 520},
+      {"index": 4, "size": "12\"", "weight_kg": 0.325, "price": 730},
+      {"index": 5, "size": "14\"", "weight_kg": 0.430, "price": 940}
+    ]},
+    {"num": 2, "title": "German Silver 2 Jars + 1 Basket Set", "size": "4.5\"-5\" jars, 8\" basket", "price": "450/- set", "box": null},
+    {"num": 3, "title": "Sindoor Pot with Velvet Box (Premium Gifting)", "size": "4\"", "price": 189, "box": "velvet box included"},
+    {"num": 4, "title": "Metal 3 Jars in 1 Basket Set", "size": "4\" jars, Tray 12x5x2", "price": "600 per set", "note": "China's net not easily available, very premium"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "note": "Raw data as given by Zen. No calculations applied. No assumptions made.",
+  "products": [
+    {"num": 1, "title": "3-Tier Brass Flower Stand", "size": "4\"-5\"", "price": 195, "box": "extra, black, \u20b935"},
+    {"num": 2, "title": "German Silver Kalash", "size": "4.5\"-5\"", "price": 185, "box": "including velvet box"},
+    {"num": 3, "title": "Shri Krishna Bansuri Art (German Silver)", "size": "3\"-5\"", "price": 250, "box": "including velvet box"},
+    {"num": 4, "title": "German Silver Votive", "size": "3\"-4\"", "price": 170, "box": "including velvet box"},
+    {"num": 5, "title": "Turtle with Plate (German Silver)", "size": "3\" turtle + 6\" plate", "price": 250, "box": "including box"},
+    {"num": 6, "title": "Turtle with Plate (German Silver)", "size": "3\" turtle + 6\" plate", "price": 250, "box": "including box"},
+    {"num": 7, "title": "Glass Bottle + 2 Glasses Set (German Silver mesh sleeve)", "size": null, "price": "470 per set", "box": "velvet box included"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "note": "Raw data as given by Zen. No calculations applied. No assumptions made.",
+  "products": [
+    {"num": 1, "title": "German Silver Basket with White Iron Jar", "size": "6\" basket, 4\" jar", "price": 400, "box": null},
+    {"num": 2, "title": "German Silver Bowl Set", "size": "3.5\" bowls (2), 2 spoons, 1 velvet box, 1 tray 7\"", "price": 249, "box": "1 velvet box included"},
+    {"num": 3, "title": "Golden Silver Bowl Set", "size": "Set of 3 bowls, 3.5\" each, 3 spoons, 1 tray", "price": 299, "box": "red velvet box included"},
+    {"num": 4, "title": "Metal Bowl Set", "size": "Set of 6, 3\" bowls (6) + 6 spoons + 1 tray", "price": 799, "box": "red velvet box included"},
+    {"num": 5, "title": "Wooden Tray + 3 Metal Jars + 1 Elephant (Premium Gifting Section)", "size": null, "price": 1750, "box": "with red velvet box"},
+    {"num": 6, "title": "Mini Urli Metal", "size": "9.5\"", "price": 260, "box": null},
+    {"num": 7, "title": "Jar Metal German Silver Unique Concept + Basket", "size": "5\" jar + 6\" basket", "price": 450, "box": null},
+    {"num": 8, "title": "Star Votive Metal", "size": "6-7\"", "price": 150, "box": null},
+    {"num": 9, "title": "Metal Votive", "size": "6-7\"", "price": 145, "box": null},
+    {"num": 10, "title": "Unique Concept Urli with Elephant Legs", "size": "8\" urli, 1.5\" elephant leg", "price": 350, "box": null},
+    {"num": 11, "title": "Taj Urli Metal", "size": "8\"", "price": 210, "box": null}
+  ]
+}

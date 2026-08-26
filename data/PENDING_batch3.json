@@ -1,0 +1,12 @@
+{
+  "note": "Raw data as given by Zen. No calculations applied. No assumptions made.",
+  "products": [
+    {"num": 1, "title": "German Silver Cow with Velvet Box", "size": "4\"", "price": 240, "box": "including velvet box"},
+    {"num": 2, "title": "German Silver (item)", "size": "6\"", "price": 300, "box": "with velvet box"},
+    {"num": 3, "title": "Gold Tone Sindoor Pot", "size": null, "price": 240, "box": "with velvet box"},
+    {"num": 4, "title": "German Silver (item)", "size": "3\"", "price": 235, "box": "with velvet box"},
+    {"num": 5, "title": "Table Top German Silver", "size": "4-5\"", "price": 245, "box": "with velvet box"},
+    {"num": 6, "title": "Bell Puja Combo, German Silver", "size": "7-8\"", "price": 350, "box": "including velvet box"},
+    {"num": 8, "title": "Brass Colourful Votive Hamper of 6", "size": "4\"", "price": 390, "box": "including box"}
+  ]
+}
